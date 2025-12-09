@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { v4 as uuid } from "uuid";
-
 import { colors, TcButton } from "../App.jsx";
 
 export default function Queue({ resetKey }) {
@@ -69,7 +68,10 @@ export default function Queue({ resetKey }) {
             </div>
 
             {/* Display */}
-            <div className="divider divider-secondary text-secondary my-10">Visualization</div>
+            <div className="divider divider-secondary text-secondary my-10">
+                Visualization
+            </div>
+
             {queue.length === 0 && (
                 <h2 className="text-center pt-4 italic">The queue is empty</h2>
             )}
